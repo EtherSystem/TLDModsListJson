@@ -38,7 +38,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.55",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -84,7 +84,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.55",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -130,7 +130,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.55",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -171,7 +171,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.55",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -212,7 +212,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.55",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -255,7 +255,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.60",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -296,7 +296,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.55",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -335,7 +335,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.55",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -379,7 +379,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.55",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -421,7 +421,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.55",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -463,7 +463,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.55",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -506,7 +506,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.55",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -547,7 +547,7 @@
 				"issues": "Some funkiness can be expected for milling machines and several inconsistent stuff every here and there, will be fixed one day."
 			},
 			"testedon": {
-				"tldversion": "2.55",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -586,7 +586,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.55",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -616,7 +616,9 @@
 			],
 			"gameversion": [],
 			"images": [],
-			"dependencies": [],
+			"dependencies": [
+				"ModSettings"
+			],
 			"status": {
 				"working": true,
 				"beta": false,
@@ -625,7 +627,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.55",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -655,7 +657,10 @@
 			],
 			"gameversion": [],
 			"images": [],
-			"dependencies": [],
+			"dependencies": [
+				"ModSettings",
+				"ModData"
+			],
 			"status": {
 				"working": true,
 				"beta": false,
@@ -664,7 +669,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.55",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -694,7 +699,9 @@
 			],
 			"gameversion": [],
 			"images": [],
-			"dependencies": [],
+			"dependencies": [
+				"ModSettings"
+			],
 			"status": {
 				"working": true,
 				"beta": false,
@@ -703,13 +710,54 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.59",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
 				"enable": true,
 				"downloads": [
 					"https://github.com/EtherSystem/Spirits---Halloween-Special/releases/latest/download/Spirits___Halloween_Special.dll"
+				]
+			},
+			"aliases": [],
+			"replaces": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.0",
+			"name": "HarvestableBirchBark",
+			"displayName": "",
+			"author": "EtherSystem",
+			"previousAuthors": "",
+			"released": "2026-12-23",
+			"updated": "2026-12-23",
+			"downloadURL": "https://github.com/EtherSystem/HarvestableBirchBark/releases/latest/download/HarvestableBirchBark.dll",
+			"modURL": "https://github.com/EtherSystem/HarvestableBirchBark",
+			"description": "Birch trees = Birch bark, gg wp",
+			"tags": "",
+			"categories": [
+				"Misc"
+			],
+			"gameversion": [],
+			"images": [],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.61",
+				"mlversion": "0.7.2"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/EtherSystem/HarvestableBirchBark/releases/latest/download/HarvestableBirchBark.dll"
 				]
 			},
 			"aliases": [],
