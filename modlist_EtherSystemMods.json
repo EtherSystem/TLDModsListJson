@@ -6,13 +6,13 @@
 	"mods": [
 		{
 			"type": "mod",
-			"version": "2.0.0",
+			"version": "2.0.1",
 			"name": "OxygenLevels",
 			"displayName": "",
 			"author": "EtherSystem, Flower Field",
 			"previousAuthors": "",
 			"released": "2026-01-07",
-			"updated": "2026-05-19",
+			"updated": "2026-12-27",
 			"downloadURL": "https://github.com/EtherSystem/OxygenLevels/releases/latest/download/OxygenLevels.dll",
 			"modURL": "https://github.com/EtherSystem/OxygenLevels",
 			"description": "Add a system to simulate oxygen deprivation based on the player's altitude.",
@@ -33,7 +33,7 @@
 			"status": {
 				"working": true,
 				"beta": false,
-				"patchnotes": "",
+				"patchnotes": "bugfix patch, check the release for the full changelog",
 				"notes": "",
 				"issues": ""
 			},
